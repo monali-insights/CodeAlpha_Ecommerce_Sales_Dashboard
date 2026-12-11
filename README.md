@@ -38,4 +38,3 @@ An interactive business intelligence dashboard built using **Microsoft Power BI*
 - `E commerce performance dashboard.png.png` — Dashboard visual snapshot
 - `Superstore_EDA.ipynb` — Python Exploratory Data Analysis notebook
 - `Sample - Superstore.csv` — Dataset used for analysis
--
